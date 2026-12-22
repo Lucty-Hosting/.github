@@ -42,6 +42,7 @@ jobs:
     uses: Lucty-Hosting/.github/.github/workflows/ci-python.yml@main
     with:
       run-lint: false        # mets false tant que `ruff check .` échoue
+      # extra-install: pip install -e ".[dev]"   # dépendances de test supplémentaires
 ```
 
 Il installe `requirements.txt`, lance `ruff` puis `pytest` (aucun test trouvé = pas d'erreur).
