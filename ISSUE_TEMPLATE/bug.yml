@@ -1,0 +1,32 @@
+name: 🐛 Bug
+description: Quelque chose ne fonctionne pas comme prévu
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Ce qui se passe
+      description: Décris le problème et ce que tu attendais à la place.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Comment le reproduire
+      placeholder: |
+        1. Aller sur ...
+        2. Cliquer sur ...
+        3. Voir l'erreur
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs ou captures d'écran
+      description: Colle les messages d'erreur. Ne mets jamais de mot de passe, token ou donnée personnelle.
+      render: shell
+  - type: input
+    id: env
+    attributes:
+      label: Environnement
+      placeholder: prod / staging / local, navigateur, version...

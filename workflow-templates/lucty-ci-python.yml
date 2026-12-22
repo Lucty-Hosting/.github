@@ -1,0 +1,18 @@
+name: CI
+
+on:
+  push:
+    branches: [$default-branch]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: Lucty-Hosting/.github/.github/workflows/ci-python.yml@main
+    # with:
+    #   python-version: "3.12"
+    #   requirements-file: requirements.txt
+    #   working-directory: "."
+    #   run-lint: false   # tant que le code n'est pas conforme à ruff

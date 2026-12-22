@@ -1,0 +1,7 @@
+{
+  "name": "LUCTY — CI Node",
+  "description": "Installe, lint et teste un projet Node via le workflow commun de l'asso.",
+  "iconName": "octicon-checklist",
+  "categories": ["JavaScript", "TypeScript"],
+  "filePatterns": ["package.json$"]
+}

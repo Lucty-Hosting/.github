@@ -1,0 +1,24 @@
+name: ✨ Amélioration
+description: Proposer une nouvelle fonctionnalité ou une amélioration
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: besoin
+    attributes:
+      label: Le besoin
+      description: Quel problème cherche-t-on à résoudre, et pour qui ?
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Ta proposition
+      description: Comment imagines-tu la solution ? Les alternatives envisagées ?
+  - type: textarea
+    id: criteres
+    attributes:
+      label: Critères d'acceptation
+      description: Comment saura-t-on que c'est terminé ?
+      placeholder: |
+        - [ ] ...
+        - [ ] ...

@@ -1,0 +1,7 @@
+{
+  "name": "LUCTY — CI Python",
+  "description": "Installe, lint (ruff) et teste (pytest) un projet Python via le workflow commun de l'asso.",
+  "iconName": "octicon-checklist",
+  "categories": ["Python"],
+  "filePatterns": ["requirements.txt$", "pyproject.toml$"]
+}

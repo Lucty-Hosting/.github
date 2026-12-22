@@ -1,0 +1,59 @@
+name: CI Python (réutilisable)
+
+# Appel depuis un dépôt :
+#   jobs:
+#     ci:
+#       uses: Lucty-Hosting/.github/.github/workflows/ci-python.yml@main
+on:
+  workflow_call:
+    inputs:
+      python-version:
+        type: string
+        default: "3.12"
+      working-directory:
+        type: string
+        default: "."
+      requirements-file:
+        type: string
+        default: "requirements.txt"
+      run-lint:
+        description: Lance ruff (désactiver si le code n'est pas encore conforme)
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: ${{ inputs.working-directory }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ inputs.python-version }}
+          cache: pip
+          cache-dependency-path: ${{ inputs.working-directory }}/${{ inputs.requirements-file }}
+
+      - name: Installer les dépendances
+        env:
+          REQ: ${{ inputs.requirements-file }}
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f "$REQ" ]; then pip install -r "$REQ"; fi
+          pip install pytest ruff
+
+      - name: Lint (ruff)
+        if: inputs.run-lint
+        run: ruff check .
+
+      - name: Tests (pytest)
+        run: |
+          python -m pytest || code=$?
+          # code 5 = aucun test trouvé : pas une erreur
+          if [ "${code:-0}" -ne 0 ] && [ "${code:-0}" -ne 5 ]; then exit "$code"; fi
