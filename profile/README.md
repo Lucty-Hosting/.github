@@ -7,7 +7,7 @@
 **Association loi 1901 • Hébergement & développement à prix coûtant 💜**
 
 [![Site](https://img.shields.io/badge/lucty.fr-8b5cf6?style=for-the-badge&logo=icloud&logoColor=white)](https://lucty.fr)
-[![Discord](https://img.shields.io/badge/Communauté-5865F2?style=for-the-badge&logo=discord&logoColor=white)](LIEN_DISCORD)
+[![Discord](https://img.shields.io/badge/Communauté-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/qyZwFeQzVU)
 [![Contact](https://img.shields.io/badge/contact@lucty.fr-1e2327?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@lucty.fr)
 
 </div>

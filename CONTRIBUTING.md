@@ -9,7 +9,7 @@ Merci de vouloir contribuer ! Voici comment faire :
 
 Un membre de l'équipe relira votre PR dès que possible.
 
-Une question ? Rejoignez notre [communauté Discord](LIEN_DISCORD) ou écrivez à contact@lucty.fr.
+Une question ? Rejoignez notre [communauté Discord](https://discord.gg/qyZwFeQzVU) ou écrivez à contact@lucty.fr.
 
 ---
 
